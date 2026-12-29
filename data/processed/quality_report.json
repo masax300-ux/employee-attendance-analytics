@@ -1,0 +1,30 @@
+{
+  "input_rows": 3602,
+  "output_rows": 3600,
+  "issues": {
+    "department_values_normalised": 2,
+    "duplicate_rows_removed": 2,
+    "non_positive_shift_length": 1,
+    "status_values_normalised": 1
+  },
+  "status_counts": {
+    "Absent": 154,
+    "Late": 493,
+    "Leave": 126,
+    "Present": 2476,
+    "Remote": 351
+  },
+  "department_counts": {
+    "Customer Service": 600,
+    "Finance": 601,
+    "HR": 600,
+    "IT": 600,
+    "Operations": 599,
+    "Sales": 600
+  },
+  "date_range": [
+    "2026-01-05",
+    "2026-03-27"
+  ],
+  "employees": 60
+}
