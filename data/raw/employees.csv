@@ -1,0 +1,61 @@
+employee_id,employee_name,department,shift_start,hire_date
+EMP001,Yusuf Haddad,Operations,08:00,2022-07-18
+EMP002,Hassan Rahman,Finance,08:00,2021-10-13
+EMP003,Yusuf Nasr,IT,09:00,2024-01-22
+EMP004,Layla Sharif,HR,08:00,2023-05-15
+EMP005,Omar Haddad,Sales,08:00,2021-07-11
+EMP006,Nour Rahman,Customer Service,09:00,2023-11-01
+EMP007,Amina Hakim,Operations,08:00,2022-02-12
+EMP008,Samir Rahman,Finance,08:00,2023-07-09
+EMP009,Mariam Haddad,IT,09:00,2021-11-23
+EMP010,Samir Khalil,HR,08:00,2022-07-24
+EMP011,Sara Rahman,Sales,08:00,2022-11-21
+EMP012,Yusuf Nasser,Customer Service,09:00,2023-02-18
+EMP013,Yusuf Khalil,Operations,08:00,2022-12-06
+EMP014,Mariam Haddad,Finance,08:00,2023-07-30
+EMP015,Yusuf Mansour,IT,09:00,2021-06-11
+EMP016,Tariq Nasr,HR,08:00,2024-06-20
+EMP017,Bilal Sharif,Sales,08:00,2022-01-29
+EMP018,Layla Haddad,Customer Service,09:00,2024-09-16
+EMP019,Hassan Saleh,Operations,08:00,2021-06-13
+EMP020,Hassan Nasser,Finance,08:00,2023-02-18
+EMP021,Mariam Farouk,IT,09:00,2024-07-25
+EMP022,Bilal Aziz,HR,08:00,2023-01-29
+EMP023,Bilal Rahman,Sales,08:00,2024-10-04
+EMP024,Mariam Qureshi,Customer Service,09:00,2024-10-31
+EMP025,Layla Sharif,Operations,08:00,2024-07-24
+EMP026,Karim Hakim,Finance,08:00,2022-05-17
+EMP027,Karim Farouk,IT,09:00,2023-02-17
+EMP028,Mariam Nasr,HR,08:00,2024-02-15
+EMP029,Hassan Nasr,Sales,08:00,2022-10-27
+EMP030,Omar Rahman,Customer Service,09:00,2021-03-07
+EMP031,Huda Mansour,Operations,08:00,2022-07-03
+EMP032,Layla Rahman,Finance,08:00,2024-03-07
+EMP033,Huda Rahman,IT,09:00,2024-09-04
+EMP034,Faris Mansour,HR,08:00,2024-08-09
+EMP035,Dina Aziz,Sales,08:00,2022-06-27
+EMP036,Sara Rahman,Customer Service,09:00,2024-02-24
+EMP037,Mariam Qureshi,Operations,08:00,2024-04-12
+EMP038,Samir Sharif,Finance,08:00,2023-03-29
+EMP039,Bilal Rahman,IT,09:00,2021-10-11
+EMP040,Faris Nasser,HR,08:00,2021-04-07
+EMP041,Yusuf Aziz,Sales,08:00,2024-07-09
+EMP042,Karim Nasr,Customer Service,09:00,2023-05-15
+EMP043,Layla Mansour,Operations,08:00,2023-02-21
+EMP044,Dina Hakim,Finance,08:00,2022-05-30
+EMP045,Amina Nasr,IT,09:00,2021-08-23
+EMP046,Mariam Nasr,HR,08:00,2022-11-28
+EMP047,Yusuf Saleh,Sales,08:00,2023-06-10
+EMP048,Karim Farouk,Customer Service,09:00,2021-01-07
+EMP049,Mariam Hakim,Operations,08:00,2022-01-01
+EMP050,Yusuf Nasr,Finance,08:00,2022-09-04
+EMP051,Nour Aziz,IT,09:00,2023-02-05
+EMP052,Karim Hakim,HR,08:00,2023-12-23
+EMP053,Amina Sharif,Sales,08:00,2022-10-26
+EMP054,Faris Haddad,Customer Service,09:00,2021-08-18
+EMP055,Bilal Saleh,Operations,08:00,2022-05-06
+EMP056,Omar Rahman,Finance,08:00,2024-03-07
+EMP057,Layla Nasser,IT,09:00,2023-09-23
+EMP058,Layla Hakim,HR,08:00,2021-09-15
+EMP059,Sara Nasr,Sales,08:00,2023-09-01
+EMP060,Karim Saleh,Customer Service,09:00,2023-12-17
