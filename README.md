@@ -25,6 +25,8 @@ See [docs/findings.md](docs/findings.md) for the full analysis,
 [docs/data_dictionary.md](docs/data_dictionary.md) for column definitions and
 [docs/kpi_dictionary.md](docs/kpi_dictionary.md) for KPI formulas.
 
+Excel report: [docs/employee-attendance-report.xlsx](docs/employee-attendance-report.xlsx).
+
 ## Project structure
 ```
 python/
